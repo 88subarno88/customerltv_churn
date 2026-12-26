@@ -1,0 +1,9 @@
+segment,customers,pct_customers,avg_recency_days,avg_frequency,avg_monetary,total_revenue,pct_revenue
+New big spenders,14746,15.5,95.0,1.0,303.47,4474921.0,28.4
+Lapsed big spenders,14314,15.1,398.0,1.0,309.92,4436250.0,28.2
+Cooling down,18606,19.6,223.0,1.0,153.76,2860824.0,18.2
+Hibernating,23096,24.3,399.0,1.0,72.94,1684601.0,10.7
+New customers,22158,23.3,93.0,1.0,73.12,1620177.0,10.3
+Champions,902,0.9,90.0,2.17,374.96,338213.0,2.1
+At-risk repeaters,584,0.6,370.0,2.05,310.98,181612.0,1.2
+Loyal,577,0.6,182.0,2.07,248.62,143452.0,0.9

@@ -1,0 +1,38 @@
+{
+  "blanket": {
+    "customers": 94983,
+    "budget": 137327.2122992918,
+    "exp_gain": 228394.4217479831,
+    "exp_profit": 91067.20944869131,
+    "roi_multiple": 1.6631403049981008
+  },
+  "targeted_segments": {
+    "customers": 49729,
+    "budget": 93851.39948853487,
+    "exp_gain": 176328.51289494304,
+    "exp_profit": 82477.11340640817,
+    "roi_multiple": 1.8788053652464052
+  },
+  "targeted_customers": {
+    "customers": 38555,
+    "budget": 84504.43056306474,
+    "exp_gain": 167042.92938276927,
+    "exp_profit": 82538.49881970453,
+    "roi_multiple": 1.9767357553886709
+  },
+  "target_segments": [
+    "New big spenders",
+    "Lapsed big spenders",
+    "Cooling down",
+    "Champions",
+    "Loyal",
+    "At-risk repeaters"
+  ],
+  "assumptions": {
+    "margin": 0.3,
+    "success": 0.05,
+    "discount": 0.1,
+    "contact_cost": 0.5,
+    "hurdle": 1.5
+  }
+}

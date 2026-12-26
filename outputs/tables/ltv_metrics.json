@@ -1,0 +1,48 @@
+{
+  "holdout": {
+    "calibration_customers": 56622,
+    "holdout_days": 184.0,
+    "actual_holdout_purchases": 720.0,
+    "pred_holdout_purchases_bgnbd": 821.4869495387611,
+    "pred_holdout_purchases_naive": 1564.9754327441365,
+    "mae_bgnbd": 0.02622879399732159,
+    "mae_naive": 0.03831008362492444,
+    "corr_bgnbd": 0.14074639415306955,
+    "actual_holdout_spend": 107072.26999999999,
+    "pred_holdout_spend": 132703.67333609477,
+    "pred_holdout_spend_repeat_only_gg": 213946.98209218547,
+    "gg_population_mean_repeat_only": 279.9585686962571,
+    "holdout_buyers": 670,
+    "holdout_buyers_actual_avg_value": 146.80520664534473,
+    "holdout_buyers_pred_avg_value": 149.04499076891435,
+    "holdout_buyers_pred_avg_value_repeat_only": 268.67304429461865,
+    "holdout_buyers_spearman_value": 0.2684666994128169,
+    "top_decile_share_of_actual_repeats": 0.2152777777777778
+  },
+  "full": {
+    "bgnbd_params": {
+      "r": 0.01654944298329885,
+      "alpha": 73.14704694672663,
+      "a": 0.35088915332143583,
+      "b": 0.06132608703628275
+    },
+    "gg_params": {
+      "p": 10.200687296918645,
+      "q": 1.3031252260091555,
+      "v": 9.462009161496582
+    },
+    "gg_population_mean_all_occasions": 318.4129474400484,
+    "gg_population_mean_repeat_only": 294.8321127968756,
+    "mean_exp_avg_value": 166.5047439963238,
+    "customers": 94983,
+    "repeat_customers": 2063,
+    "pct_repeat": 0.021719676152574672,
+    "corr_frequency_monetary_repeaters": -0.0009472058533787077,
+    "spearman_first_vs_repeat_value": 0.3298152746574577,
+    "total_ltv_12m": 275327.4316164817,
+    "mean_ltv_12m": 2.898702205831377,
+    "median_ltv_12m": 1.5704504478297565,
+    "top10pct_share_ltv": 0.4651631372218206,
+    "exp_purchases_12m_total": 1769.746703175308
+  }
+}

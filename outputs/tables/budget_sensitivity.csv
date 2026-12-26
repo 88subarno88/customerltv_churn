@@ -1,0 +1,13 @@
+success,margin,blanket_profit,blanket_roi,targeted_profit,targeted_roi,targeted_customers,target_segments
+0.02,0.2,-32305.365187636962,0.6534151070992229,0.0,0.0,0,
+0.02,0.3,-1852.7753954080545,0.9801226837010826,3144.727142926787,2.1823776740910157,902,Champions
+0.02,0.4,28599.810099395807,1.3068302141984458,30959.006257259003,1.7202840920816322,31123,"New big spenders, Lapsed big spenders, Champions, Loyal, At-risk repeaters"
+0.05,0.2,14935.732068210782,1.1087601781041019,4938.853912836741,2.043023660447391,902,Champions
+0.05,0.3,91067.20944869131,1.6631403049981008,82477.11340640817,1.8788053652464052,49729,"New big spenders, Lapsed big spenders, Cooling down, Champions, Loyal, At-risk repeaters"
+0.05,0.4,167198.67643571337,2.2175203562082038,157806.22990607476,2.3521475312030105,71887,"New big spenders, Lapsed big spenders, Cooling down, New customers, Champions, Loyal, At-risk repeaters"
+0.1,0.2,93670.89204570808,1.4442431695547426,71383.70653761912,1.6291088846343786,31123,"New big spenders, Lapsed big spenders, Champions, Loyal, At-risk repeaters"
+0.1,0.3,245933.84680666914,2.1663648036240852,245933.84680666914,2.1663648036240852,94983,"New big spenders, Lapsed big spenders, Cooling down, New customers, Champions, Hibernating, Loyal, At-risk repeaters"
+0.1,0.4,398196.78078071325,2.8884863391094853,398196.78078071325,2.8884863391094853,94983,"New big spenders, Lapsed big spenders, Cooling down, New customers, Hibernating, Champions, Loyal, At-risk repeaters"
+0.15,0.2,172406.05700714927,1.6062464585269516,145901.02112000636,1.705667636895105,49729,"New big spenders, Lapsed big spenders, Cooling down, Champions, Loyal, At-risk repeaters"
+0.15,0.3,400800.4947055507,2.409369744364691,400800.4947055507,2.409369744364691,94983,"New big spenders, Lapsed big spenders, Cooling down, New customers, Hibernating, Champions, Loyal, At-risk repeaters"
+0.15,0.4,629194.9002264587,3.212492917053903,629194.9002264587,3.212492917053903,94983,"New big spenders, Lapsed big spenders, Cooling down, New customers, Hibernating, Champions, Loyal, At-risk repeaters"

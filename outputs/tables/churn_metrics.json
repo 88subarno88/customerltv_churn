@@ -1,0 +1,89 @@
+{
+  "train_rows": 22223,
+  "train_positive_rate": 0.016109436169734058,
+  "test_rows": 56622,
+  "test_positive_rate": 0.011815195507046732,
+  "n_trees": 109,
+  "comparison": [
+    {
+      "model": "Recency only",
+      "roc_auc": 0.5674273333771989,
+      "pr_auc": 0.015461948593260595,
+      "lift_top10pct": 1.5396657442504746,
+      "capture_top10pct": 0.15396113602391628,
+      "mean_pred": -158.57807919183355,
+      "actual_rate": 0.011815195507046732
+    },
+    {
+      "model": "Logistic (RFM)",
+      "roc_auc": 0.588261616752497,
+      "pr_auc": 0.034381018561502844,
+      "lift_top10pct": 2.0927495552919075,
+      "capture_top10pct": 0.20926756352765322,
+      "mean_pred": 0.014200249971192397,
+      "actual_rate": 0.011815195507046732
+    },
+    {
+      "model": "Logistic (all features)",
+      "roc_auc": 0.5923247108125689,
+      "pr_auc": 0.029918086471783453,
+      "lift_top10pct": 1.988112077527312,
+      "capture_top10pct": 0.19880418535127056,
+      "mean_pred": 0.01324497146577985,
+      "actual_rate": 0.011815195507046732
+    },
+    {
+      "model": "XGBoost (all features)",
+      "roc_auc": 0.5894379056178288,
+      "pr_auc": 0.02289958622778016,
+      "lift_top10pct": 2.0329567108549957,
+      "capture_top10pct": 0.20328849028400597,
+      "mean_pred": 0.014674359932541847,
+      "actual_rate": 0.011815195507046732
+    }
+  ],
+  "top_features": [
+    {
+      "feature": "recency_days",
+      "mean_abs_shap": 0.1768687218427658
+    },
+    {
+      "feature": "avg_installments",
+      "mean_abs_shap": 0.08365754038095474
+    },
+    {
+      "feature": "avg_review",
+      "mean_abs_shap": 0.04690028354525566
+    },
+    {
+      "feature": "avg_freight_share",
+      "mean_abs_shap": 0.034585677087306976
+    },
+    {
+      "feature": "max_order_value",
+      "mean_abs_shap": 0.03427450731396675
+    },
+    {
+      "feature": "last_freight_share",
+      "mean_abs_shap": 0.03143977373838425
+    },
+    {
+      "feature": "last_installments",
+      "mean_abs_shap": 0.031117450445890427
+    },
+    {
+      "feature": "n_orders",
+      "mean_abs_shap": 0.030241448432207108
+    },
+    {
+      "feature": "avg_occasion_value",
+      "mean_abs_shap": 0.027614202350378036
+    },
+    {
+      "feature": "last_category=furniture_decor",
+      "mean_abs_shap": 0.027142081409692764
+    }
+  ],
+  "scored_customers": 94983,
+  "mean_p_churn_now": 0.9890740513801575
+}

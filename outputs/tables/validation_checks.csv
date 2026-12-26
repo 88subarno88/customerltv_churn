@@ -1,0 +1,13 @@
+check_name,result,detail
+"raw orders = 99,441",PASS,99441
+every order has a customer,PASS,
+order_facts has one row per order_id,PASS,98198
+no canceled/unavailable orders in order_facts,PASS,
+no orders on/after data end,PASS,2018-08-29 15:00:37
+order value within 3% of payments (total),PASS,0.9999
+customer_features one row per person,PASS,94983
+customer_features revenue = order_facts revenue,PASS,
+train snapshot uses only pre-cutoff orders,PASS,2017-08-31
+test label window ends inside the data,PASS,2018-08-28 00:00:00
+RFM covers every customer,PASS,
+first_orders: one row per customer,PASS,56418
