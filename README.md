@@ -5,6 +5,8 @@ Customer lifetime value, churn and retention-budget analysis on the **Olist Braz
 SQL in DuckDB, BG/NBD + Gamma-Gamma for LTV, XGBoost + SHAP for churn, a delivery-delay study, and a
 Streamlit budget optimizer.
 
+**Live dashboard:** https://ltv-churn-88subarno88.streamlit.app
+
 **Question:** which customers are worth retention budget, how much should we spend, and does a targeted
 campaign beat a blanket discount?
 
